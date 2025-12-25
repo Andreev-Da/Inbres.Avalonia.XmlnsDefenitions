@@ -1,0 +1,22 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Inbres.Avalonia.XmlnsDefinitions", "Source\Inbres.Avalonia.XmlnsDefinitions\Inbres.Avalonia.XmlnsDefinitions.csproj", "{29154E8C-6DA6-4501-8ED2-1F5C293ED890}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TestApp", "Source\TestApp\TestApp.csproj", "{E2B96A58-4ACB-46EC-9A40-CD8397D5F08A}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{29154E8C-6DA6-4501-8ED2-1F5C293ED890}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{29154E8C-6DA6-4501-8ED2-1F5C293ED890}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{29154E8C-6DA6-4501-8ED2-1F5C293ED890}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{29154E8C-6DA6-4501-8ED2-1F5C293ED890}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E2B96A58-4ACB-46EC-9A40-CD8397D5F08A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E2B96A58-4ACB-46EC-9A40-CD8397D5F08A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E2B96A58-4ACB-46EC-9A40-CD8397D5F08A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E2B96A58-4ACB-46EC-9A40-CD8397D5F08A}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
